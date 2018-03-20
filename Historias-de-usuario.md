@@ -1,0 +1,1 @@
+# Batería de historias de usuarios para la aplicación
