@@ -1,6 +1,6 @@
 # Los miembros del equipo acuerdan realizar las siguientes tareas:
 
-- WebSockets -> Serio Fernandez
+- WebSockets -> Sergio Fernandez
 - Cucumber -> Sergio Rodriguez
 - Listar Incidencias -> Pablo Baragaño
 - Notificaciones -> Daniel Fuego
